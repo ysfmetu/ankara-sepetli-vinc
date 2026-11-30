@@ -81,25 +81,6 @@ export default function EtimesgutPage() {
     },
     {
       '@context': 'https://schema.org',
-      '@type': 'LocalBusiness',
-      '@id': `${SEO_CONFIG.baseUrl}/#business`,
-      name: 'ASV Ankara Sepetli Vinç Kiralama',
-      url: SEO_CONFIG.baseUrl,
-      telephone: '+905516066878',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Ostim Organize Sanayi Bölgesi',
-        addressLocality: 'Yenimahalle',
-        addressRegion: 'Ankara',
-        addressCountry: 'TR',
-      },
-      areaServed: {
-        '@type': 'City',
-        name: 'Ankara',
-      },
-    },
-    {
-      '@context': 'https://schema.org',
       '@type': 'FAQPage',
       mainEntity: faqs.map((faq) => ({
         '@type': 'Question',
@@ -183,9 +164,9 @@ export default function EtimesgutPage() {
                   >
                     operatörlü sepetli vinç
                   </Link>{' '}
-                  hizmeti sunuyoruz. Tabela montajı, dış cephe çalışmaları, ağaç budama,
-                  çatı ve bakım işleri ile yüksek erişim gerektiren her türlü çalışmada
-                  sahaya uygun araç yönlendiriyoruz.
+                  hizmeti sunuyoruz. Tabela montajı, dış cephe çalışmaları, ağaç budama, çatı ve
+                  bakım işleri ile yüksek erişim gerektiren her türlü çalışmada sahaya uygun araç
+                  yönlendiriyoruz.
                 </p>
                 <p>
                   Kısa süreli işlerden uzun saha çalışmalarına kadar ihtiyaca göre{' '}
@@ -239,8 +220,8 @@ export default function EtimesgutPage() {
               Etimesgut&apos;ta Gerçekleştirdiğimiz Vinç Çalışmaları
             </h2>
             <p className="text-lg text-gray-600 mb-12 max-w-3xl mx-auto">
-              Etimesgut, Elvankent, Yaşamkent, Bağlıca ve Şaşmaz hattında tamamladığımız gerçek
-              saha çalışmalarından bazılarını inceleyin.
+              Etimesgut, Elvankent, Yaşamkent, Bağlıca ve Şaşmaz hattında tamamladığımız gerçek saha
+              çalışmalarından bazılarını inceleyin.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-left mb-12">
@@ -262,8 +243,8 @@ export default function EtimesgutPage() {
                     Elvankent Halı Saha Yapımına Vinç Desteği
                   </h3>
                   <p className="text-gray-700 mb-6 flex-grow text-sm leading-relaxed">
-                    Elvankent&apos;teki halı saha yapım çalışmasına 36 ve 50 metre çift kırma vinçler ile
-                    27 metre sepetli vinç kullanarak toplam 17 araç-gün destek sağladık.
+                    Elvankent&apos;teki halı saha yapım çalışmasına 36 ve 50 metre çift kırma
+                    vinçler ile 27 metre sepetli vinç kullanarak toplam 17 araç-gün destek sağladık.
                   </p>
                   <Link
                     href="/blog/etimesgut-elvankent-hali-saha-yapimi-vinc-destegi"
@@ -353,10 +334,9 @@ export default function EtimesgutPage() {
                     İncek&apos;ten Şaşmaz&apos;a Konteyner Taşıma
                   </h3>
                   <p className="text-gray-700 flex-grow text-sm leading-relaxed">
-                    İncek bölgesinden alınan konteyner, vinç desteğiyle İstanbul
-                    Yolu–Şaşmaz Kavşağı bölgesine taşındı. Kaldırma, taşıma
-                    aracına alma ve varış noktasında kontrollü şekilde indirme
-                    planlı olarak tamamlandı.
+                    İncek bölgesinden alınan konteyner, vinç desteğiyle İstanbul Yolu–Şaşmaz Kavşağı
+                    bölgesine taşındı. Kaldırma, taşıma aracına alma ve varış noktasında kontrollü
+                    şekilde indirme planlı olarak tamamlandı.
                   </p>
                 </div>
               </div>
@@ -400,9 +380,7 @@ export default function EtimesgutPage() {
                 <div className="bg-teal-100 w-16 h-16 rounded-2xl flex items-center justify-center text-teal-600 mb-6">
                   <Building2 size={32} />
                 </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">
-                  Eryaman &amp; Bağlıca
-                </h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">Eryaman &amp; Bağlıca</h3>
                 <p className="text-sm text-gray-600 mb-4 leading-relaxed">
                   Site dış cephe, bina bakım ve ortak alan çalışmaları. Detaylı bilgi için{' '}
                   <Link
@@ -446,9 +424,7 @@ export default function EtimesgutPage() {
                 <div className="bg-indigo-100 w-16 h-16 rounded-2xl flex items-center justify-center text-indigo-600 mb-6">
                   <Home size={32} />
                 </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">
-                  Elvankent &amp; Ahi Mesut
-                </h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">Elvankent &amp; Ahi Mesut</h3>
                 <ul className="space-y-3">
                   <li className="flex items-start gap-2 text-gray-700">
                     <CheckCircle2 className="text-indigo-600 shrink-0 mt-1" size={18} />
@@ -647,11 +623,12 @@ export default function EtimesgutPage() {
               </h2>
               <div className="prose prose-lg text-gray-600 max-w-none text-left mb-8">
                 <p>
-                  Etimesgut&apos;ta sepetli vinç kiralama fiyatları <strong>çalışma yüksekliği</strong>,
-                  kullanılacak araç, <strong>işin süresi</strong> ve çalışma alanının koşullarına göre
-                  değişir. Kısa tabela, bakım ve montaj işleri için{' '}
-                  <strong>saatlik kiralama</strong>; uzun süren cephe ve şantiye çalışmaları için{' '}
-                  <strong>günlük kiralama</strong> tercih edilebilir.
+                  Etimesgut&apos;ta sepetli vinç kiralama fiyatları{' '}
+                  <strong>çalışma yüksekliği</strong>, kullanılacak araç,{' '}
+                  <strong>işin süresi</strong> ve çalışma alanının koşullarına göre değişir. Kısa
+                  tabela, bakım ve montaj işleri için <strong>saatlik kiralama</strong>; uzun süren
+                  cephe ve şantiye çalışmaları için <strong>günlük kiralama</strong> tercih
+                  edilebilir.
                 </p>
                 <p>
                   Site içi giriş koşulları, operatör gereksinimleri ve işin türü (tabela, cephe,
@@ -727,9 +704,7 @@ export default function EtimesgutPage() {
         {/* 7. ETİMESGUT REHBERİ */}
         <section className="py-12 bg-white border-b border-gray-100">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl text-center">
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
-              Etimesgut Rehberi
-            </h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Etimesgut Rehberi</h2>
             <p className="text-lg text-gray-600 mb-5">
               Etimesgut, Eryaman, Bağlıca ve Elvankent&apos;te sepetli vinç kullanım alanlarını
               detaylı olarak anlattığımız rehber içeriğimizi inceleyin.

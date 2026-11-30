@@ -88,18 +88,6 @@ export default function HizmetlerPage() {
         url: getCanonicalUrl('/hizmetler'),
       },
       {
-        '@type': 'LocalBusiness',
-        '@id': `${SEO_CONFIG.baseUrl}/#business`,
-        name: 'ASV Ankara Sepetli Vinç Kiralama',
-        url: SEO_CONFIG.baseUrl,
-        telephone: siteConfig.contact.phoneE164,
-        address: {
-          '@type': 'PostalAddress',
-          addressLocality: 'Ankara',
-          addressCountry: 'TR',
-        },
-      },
-      {
         '@type': 'FAQPage',
         mainEntity: faqs.map((faq) => ({
           '@type': 'Question',

@@ -23,7 +23,7 @@ const recentProjects: RecentProject[] = [
     title: 'Hoşdere Akbank – Dış Cephe Cam Temizliği',
     location: 'Hoşdere Caddesi – Çankaya',
     description:
-      'Çankaya Hoşdere\'deki Akbank şubesinde sepetli vinç kullanılarak gerçekleştirilen dış cephe cam temizliği çalışması.',
+      "Çankaya Hoşdere'deki Akbank şubesinde sepetli vinç kullanılarak gerçekleştirilen dış cephe cam temizliği çalışması.",
     href: '/blog/cankaya-hosdere-akbank-sepetli-vinc-cam-temizligi',
     badge: 'Hoşdere / Çankaya',
     image: '/images/blog/cankaya-hosdere-akbank-vinc-kiralama-calismasi.webp',
@@ -32,7 +32,7 @@ const recentProjects: RecentProject[] = [
     title: 'Oran Sitesi – Çatı ve Oluk Tamiri',
     location: 'Oran Mahallesi – Çankaya',
     description:
-      'Oran Sitesi\'nde hasarlı çatı oluğu sepetli vinç mobil platformuyla güvenli ve hızlı biçimde onarıldı.',
+      "Oran Sitesi'nde hasarlı çatı oluğu sepetli vinç mobil platformuyla güvenli ve hızlı biçimde onarıldı.",
     href: '/blog/oran-sitesi-cankaya-cati-oluk-tamiri-sepetli-vinc',
     badge: 'Oran / Çankaya',
     image: '/images/blog/cankaya-oran-sepetli-vinc-cati-oluk-tamiri-asv-vinc.png',
@@ -80,7 +80,8 @@ const recentProjects: RecentProject[] = [
       'Bahçelievler bölgesinde çevre ve yaya güvenliği sağlanarak sepetli vinç ile yüksek ağaç budama çalışması tamamlandı.',
     href: '/blog/cankaya-bahcelievler-agac-budama-sepetli-vinc-destegi',
     badge: 'Bahçelievler / Çankaya',
-    image: '/images/blog/ankara-sepetli-vinc-kiralama-bahcelievler-buyulu-fener-dut-agaci-budama.png',
+    image:
+      '/images/blog/ankara-sepetli-vinc-kiralama-bahcelievler-buyulu-fener-dut-agaci-budama.png',
   },
 ];
 
@@ -164,24 +165,6 @@ export default function CankayaPage() {
         url: getCanonicalUrl('/bolgeler/cankaya-sepetli-vinc-kiralama'),
       },
       {
-        '@type': 'LocalBusiness',
-        '@id': `${SEO_CONFIG.baseUrl}/#business`,
-        name: 'ASV Ankara Sepetli Vinç Kiralama',
-        url: SEO_CONFIG.baseUrl,
-        telephone: '+905516066878',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: 'Ostim Organize Sanayi Bölgesi',
-          addressLocality: 'Yenimahalle',
-          addressRegion: 'Ankara',
-          addressCountry: 'TR',
-        },
-        areaServed: {
-          '@type': 'City',
-          name: 'Ankara',
-        },
-      },
-      {
         '@type': 'FAQPage',
         mainEntity: faqs.map((faq) => ({
           '@type': 'Question',
@@ -260,8 +243,8 @@ export default function CankayaPage() {
 
               <div className="prose prose-lg text-gray-200 mb-8 max-w-3xl font-light text-base md:text-lg">
                 <p>
-                  Ankara Çankaya genelinde banka şubeleri, iş merkezleri, plazalar ve konut projeleri
-                  için profesyonel{' '}
+                  Ankara Çankaya genelinde banka şubeleri, iş merkezleri, plazalar ve konut
+                  projeleri için profesyonel{' '}
                   <Link
                     href="/hizmetler/operatorlu-vinc-kiralama"
                     className="text-blue-300 hover:text-white underline font-medium"
@@ -419,7 +402,8 @@ export default function CankayaPage() {
                 Sıkça Sorulan Sorular
               </h2>
               <p className="text-base md:text-lg text-gray-600">
-                Çankaya bölgesindeki vinç kiralama ve saha operasyonlarımızla ilgili merak edilenler.
+                Çankaya bölgesindeki vinç kiralama ve saha operasyonlarımızla ilgili merak
+                edilenler.
               </p>
             </div>
 

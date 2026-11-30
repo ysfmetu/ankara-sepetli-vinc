@@ -28,7 +28,7 @@ export default function CepheTemizligiPage() {
             '@context': 'https://schema.org',
             '@type': 'Service',
             name: 'Cephe Temizliği',
-            provider: { '@type': 'LocalBusiness', name: 'Ankara Sepetli Vinç' },
+            provider: { '@id': 'https://ankarasepetlivinckirala.com/#business' },
             areaServed: { '@type': 'City', name: 'Ankara' },
             description:
               'Sepetli vinç yardımıyla yüksek katlı binaların cephe ve cam temizlikleri Ankara içi profesyonel şekilde tamamlanır.',

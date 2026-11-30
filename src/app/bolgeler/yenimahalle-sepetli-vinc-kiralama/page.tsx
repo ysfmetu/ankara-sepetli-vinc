@@ -77,24 +77,6 @@ export default function YenimahallePage() {
         url: getCanonicalUrl('/bolgeler/yenimahalle-sepetli-vinc-kiralama'),
       },
       {
-        '@type': 'LocalBusiness',
-        '@id': `${SEO_CONFIG.baseUrl}/#business`,
-        name: 'ASV Ankara Sepetli Vinç Kiralama',
-        url: SEO_CONFIG.baseUrl,
-        telephone: '+905516066878',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: 'Ostim Organize Sanayi Bölgesi',
-          addressLocality: 'Yenimahalle',
-          addressRegion: 'Ankara',
-          addressCountry: 'TR',
-        },
-        areaServed: {
-          '@type': 'City',
-          name: 'Ankara',
-        },
-      },
-      {
         '@type': 'FAQPage',
         mainEntity: faqs.map((faq) => ({
           '@type': 'Question',
@@ -389,8 +371,8 @@ export default function YenimahallePage() {
               Yenimahalle’de en yakın vinci hızlıca yönlendirelim.
             </h3>
             <p className="text-primary-foreground mb-8 text-lg">
-              Fabrikanız, siteniz veya apartmanınız için Merkez Garaj&apos;dan hemen çıkış
-              yapıyoruz.
+              Fabrikanız, siteniz veya apartmanınız için çalışma konumunuzu paylaşın, en kısa sürede
+              sahaya çıkıyoruz.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <a

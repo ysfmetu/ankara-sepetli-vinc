@@ -1,12 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
-import {
-  Phone,
-  MessageCircle,
-  ChevronRight,
-  ClipboardList,
-} from 'lucide-react';
+import { Phone, MessageCircle, ChevronRight, ClipboardList } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Breadcrumb from '@/components/Breadcrumb';
@@ -71,24 +66,6 @@ export default function KahramankazanPage() {
         description:
           'Kahramankazan, Otonomi, Saray ve Keresteciler Sanayi bölgesindeki üretim tesisleri, iş merkezleri ve ticari yapılar için operatörlü sepetli vinç ve dış cephe erişim hizmeti.',
         url: getCanonicalUrl('/bolgeler/kahramankazan-sepetli-vinc-kiralama'),
-      },
-      {
-        '@type': 'LocalBusiness',
-        '@id': `${SEO_CONFIG.baseUrl}/#business`,
-        name: 'ASV Ankara Sepetli Vinç Kiralama',
-        url: SEO_CONFIG.baseUrl,
-        telephone: '+905516066878',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: 'Ostim Organize Sanayi Bölgesi',
-          addressLocality: 'Yenimahalle',
-          addressRegion: 'Ankara',
-          addressCountry: 'TR',
-        },
-        areaServed: {
-          '@type': 'City',
-          name: 'Ankara',
-        },
       },
       {
         '@type': 'FAQPage',
@@ -240,7 +217,8 @@ export default function KahramankazanPage() {
                 Kahramankazan’da Gerçekleştirdiğimiz Vinç Çalışmaları
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                Otonomi, Keresteciler ve Saray bölgesinde tamamladığımız gerçek saha operasyonlarını inceleyin.
+                Otonomi, Keresteciler ve Saray bölgesinde tamamladığımız gerçek saha operasyonlarını
+                inceleyin.
               </p>
             </div>
 
@@ -270,7 +248,9 @@ export default function KahramankazanPage() {
                       Otonomi İş Merkezinde Dış Cephe Cam Silme ve Sepetli Vinç
                     </h3>
                     <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                      Ankara Kahramankazan Otonomi bölgesindeki bir iş merkezinde, dış cephe cam silme ve sepetli vinç hizmetini birlikte gerçekleştirdik. Yüksek cam yüzeylerine vinçle erişim sağlanarak temizlik çalışması tamamlandı.
+                      Ankara Kahramankazan Otonomi bölgesindeki bir iş merkezinde, dış cephe cam
+                      silme ve sepetli vinç hizmetini birlikte gerçekleştirdik. Yüksek cam
+                      yüzeylerine vinçle erişim sağlanarak temizlik çalışması tamamlandı.
                     </p>
                   </div>
                   <span className="text-sm font-bold text-slate-700 group-hover:text-slate-900 flex items-center gap-1.5 mt-auto pt-3 border-t border-gray-100">
@@ -303,8 +283,9 @@ export default function KahramankazanPage() {
                       Keresteciler Sanayi Sitesi Karot Çalışması
                     </h3>
                     <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                      Keresteciler Sanayi Sitesi&apos;ndeki yeni endüstriyel yapının kolonlarından karot
-                      numunesi alınması amacıyla 27 metrelik sepetli platform desteği sağlandı.
+                      Keresteciler Sanayi Sitesi&apos;ndeki yeni endüstriyel yapının kolonlarından
+                      karot numunesi alınması amacıyla 27 metrelik sepetli platform desteği
+                      sağlandı.
                     </p>
                   </div>
                   <span className="text-sm font-bold text-slate-700 group-hover:text-slate-900 flex items-center gap-1.5 mt-auto pt-3 border-t border-gray-100">
@@ -324,7 +305,8 @@ export default function KahramankazanPage() {
                 Kahramankazan’da Sunulan Vinç Hizmetleri
               </h2>
               <p className="text-gray-600 max-w-2xl mx-auto">
-                Sanayi tesisleri, iş merkezleri ve ticari yapılar için sunduğumuz kiralama çözümleri.
+                Sanayi tesisleri, iş merkezleri ve ticari yapılar için sunduğumuz kiralama
+                çözümleri.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
@@ -335,7 +317,10 @@ export default function KahramankazanPage() {
                 <span className="font-semibold text-gray-800 group-hover:text-slate-900 transition-colors">
                   Sepetli Vinç Kiralama
                 </span>
-                <ChevronRight size={18} className="text-gray-400 group-hover:text-slate-700 group-hover:translate-x-0.5 transition-all" />
+                <ChevronRight
+                  size={18}
+                  className="text-gray-400 group-hover:text-slate-700 group-hover:translate-x-0.5 transition-all"
+                />
               </Link>
               <Link
                 href="/hizmetler/operatorlu-vinc-kiralama"
@@ -344,7 +329,10 @@ export default function KahramankazanPage() {
                 <span className="font-semibold text-gray-800 group-hover:text-slate-900 transition-colors">
                   Operatörlü Vinç Kiralama
                 </span>
-                <ChevronRight size={18} className="text-gray-400 group-hover:text-slate-700 group-hover:translate-x-0.5 transition-all" />
+                <ChevronRight
+                  size={18}
+                  className="text-gray-400 group-hover:text-slate-700 group-hover:translate-x-0.5 transition-all"
+                />
               </Link>
               <Link
                 href="/hizmetler/saatlik-vinc-kiralama"
@@ -353,7 +341,10 @@ export default function KahramankazanPage() {
                 <span className="font-semibold text-gray-800 group-hover:text-slate-900 transition-colors">
                   Saatlik Vinç Kiralama
                 </span>
-                <ChevronRight size={18} className="text-gray-400 group-hover:text-slate-700 group-hover:translate-x-0.5 transition-all" />
+                <ChevronRight
+                  size={18}
+                  className="text-gray-400 group-hover:text-slate-700 group-hover:translate-x-0.5 transition-all"
+                />
               </Link>
               <Link
                 href="/hizmetler/gunluk-vinc-kiralama"
@@ -362,7 +353,10 @@ export default function KahramankazanPage() {
                 <span className="font-semibold text-gray-800 group-hover:text-slate-900 transition-colors">
                   Günlük Vinç Kiralama
                 </span>
-                <ChevronRight size={18} className="text-gray-400 group-hover:text-slate-700 group-hover:translate-x-0.5 transition-all" />
+                <ChevronRight
+                  size={18}
+                  className="text-gray-400 group-hover:text-slate-700 group-hover:translate-x-0.5 transition-all"
+                />
               </Link>
               <Link
                 href="/hizmetler/cephe-temizligi-sepetli-vinc"
@@ -371,7 +365,10 @@ export default function KahramankazanPage() {
                 <span className="font-semibold text-gray-800 group-hover:text-slate-900 transition-colors">
                   Dış Cephe Temizliği İçin Sepetli Vinç
                 </span>
-                <ChevronRight size={18} className="text-gray-400 group-hover:text-slate-700 group-hover:translate-x-0.5 transition-all" />
+                <ChevronRight
+                  size={18}
+                  className="text-gray-400 group-hover:text-slate-700 group-hover:translate-x-0.5 transition-all"
+                />
               </Link>
               <Link
                 href="/hizmetler/elektrik-bakim"
@@ -380,7 +377,10 @@ export default function KahramankazanPage() {
                 <span className="font-semibold text-gray-800 group-hover:text-slate-900 transition-colors">
                   Elektrik Bakım Çalışmaları
                 </span>
-                <ChevronRight size={18} className="text-gray-400 group-hover:text-slate-700 group-hover:translate-x-0.5 transition-all" />
+                <ChevronRight
+                  size={18}
+                  className="text-gray-400 group-hover:text-slate-700 group-hover:translate-x-0.5 transition-all"
+                />
               </Link>
             </div>
           </div>
@@ -394,7 +394,8 @@ export default function KahramankazanPage() {
                 Sıkça Sorulan Sorular
               </h2>
               <p className="text-lg text-gray-600">
-                Kahramankazan, Otonomi, Keresteciler ve Saray bölgesindeki vinç operasyonlarıyla ilgili merak edilenler.
+                Kahramankazan, Otonomi, Keresteciler ve Saray bölgesindeki vinç operasyonlarıyla
+                ilgili merak edilenler.
               </p>
             </div>
 

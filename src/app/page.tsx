@@ -27,40 +27,6 @@ export default function Home() {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'LocalBusiness',
-        '@id': `${siteUrl}/#business`,
-        name: 'ASV Ankara Sepetli Vinç Kiralama',
-        image: `${siteUrl}/logo.png`,
-        telephone: '+905516066878',
-        email: 'info@ankarasepetlivinckirala.com',
-        priceRange: '₺₺',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: 'Ostim Organize Sanayi Bölgesi',
-          addressLocality: 'Yenimahalle',
-          addressRegion: 'Ankara',
-          addressCountry: 'TR',
-        },
-        serviceArea: {
-          '@type': 'City',
-          name: 'Ankara',
-        },
-        areaServed: [
-          { '@type': 'City', name: 'Çankaya' },
-          { '@type': 'City', name: 'Yenimahalle' },
-          { '@type': 'City', name: 'Etimesgut' },
-          { '@type': 'City', name: 'Sincan' },
-          { '@type': 'City', name: 'Keçiören' },
-        ],
-        openingHoursSpecification: {
-          '@type': 'OpeningHoursSpecification',
-          dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-          opens: '00:00',
-          closes: '23:59',
-        },
-        url: siteUrl,
-      },
-      {
         '@type': 'FAQPage',
         mainEntity: [
           {

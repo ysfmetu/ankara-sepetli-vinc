@@ -81,24 +81,6 @@ export default function PursaklarPage() {
         url: getCanonicalUrl('/bolgeler/pursaklar-sepetli-vinc-kiralama'),
       },
       {
-        '@type': 'LocalBusiness',
-        '@id': `${SEO_CONFIG.baseUrl}/#business`,
-        name: 'ASV Ankara Sepetli Vinç Kiralama',
-        url: SEO_CONFIG.baseUrl,
-        telephone: '+905516066878',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: 'Ostim Organize Sanayi Bölgesi',
-          addressLocality: 'Yenimahalle',
-          addressRegion: 'Ankara',
-          addressCountry: 'TR',
-        },
-        areaServed: {
-          '@type': 'City',
-          name: 'Ankara',
-        },
-      },
-      {
         '@type': 'FAQPage',
         mainEntity: faqs.map((faq) => ({
           '@type': 'Question',

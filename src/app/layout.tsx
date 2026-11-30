@@ -63,25 +63,30 @@ export const metadata: Metadata = {
 
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@type': 'LocalBusiness',
+  '@type': 'Organization',
+  '@id': `${SEO_CONFIG.baseUrl}/#business`,
   name: 'ASV Ankara Sepetli Vinç Kiralama',
+  url: SEO_CONFIG.baseUrl,
   image: `${SEO_CONFIG.baseUrl}/og-image.jpg`,
   description: SEO_CONFIG.defaultDescription,
-  '@id': `${SEO_CONFIG.baseUrl}/#business`,
-  url: SEO_CONFIG.baseUrl,
   telephone: '+905516066878',
+  email: 'info@ankarasepetlivinckirala.com',
   hasMap: 'https://maps.app.goo.gl/Lan3WcJZBdS5fsyp6',
   sameAs: ['https://maps.app.goo.gl/Lan3WcJZBdS5fsyp6'],
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: 'Ostim Organize Sanayi Bölgesi',
-    addressLocality: 'Yenimahalle',
-    addressRegion: 'Ankara',
-    addressCountry: 'TR',
-  },
-  areaServed: {
-    '@type': 'City',
-    name: 'Ankara',
+  areaServed: [
+    { '@type': 'City', name: 'Ankara' },
+    { '@type': 'City', name: 'Çankaya' },
+    { '@type': 'City', name: 'Yenimahalle' },
+    { '@type': 'City', name: 'Etimesgut' },
+    { '@type': 'City', name: 'Sincan' },
+    { '@type': 'City', name: 'Keçiören' },
+  ],
+  contactPoint: {
+    '@type': 'ContactPoint',
+    telephone: '+905516066878',
+    contactType: 'customer service',
+    areaServed: 'TR',
+    availableLanguage: 'Turkish',
   },
 };
 

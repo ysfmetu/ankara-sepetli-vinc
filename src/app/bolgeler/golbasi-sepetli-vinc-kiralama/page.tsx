@@ -68,24 +68,6 @@ export default function GolbasiPage() {
         url: getCanonicalUrl('/bolgeler/golbasi-sepetli-vinc-kiralama'),
       },
       {
-        '@type': 'LocalBusiness',
-        '@id': `${SEO_CONFIG.baseUrl}/#business`,
-        name: 'ASV Ankara Sepetli Vinç Kiralama',
-        url: SEO_CONFIG.baseUrl,
-        telephone: '+905516066878',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: 'Ostim Organize Sanayi Bölgesi',
-          addressLocality: 'Yenimahalle',
-          addressRegion: 'Ankara',
-          addressCountry: 'TR',
-        },
-        areaServed: {
-          '@type': 'City',
-          name: 'Ankara',
-        },
-      },
-      {
         '@type': 'FAQPage',
         mainEntity: faqs.map((faq) => ({
           '@type': 'Question',
@@ -158,9 +140,9 @@ export default function GolbasiPage() {
                 Gölbaşı Sepetli Vinç Kiralama
               </h1>
               <p className="text-lg text-gray-200 my-6 max-w-3xl leading-relaxed">
-                Gölbaşı, Tulumtaş ve İncek çevresinde ağaç budama, villa bakımı ve dış cephe
-                işleri için sepetli vinç kiralama hizmeti sunuyoruz. İşinize uygun erişim
-                çözümünü saha koşullarına göre birlikte değerlendirebiliriz.
+                Gölbaşı, Tulumtaş ve İncek çevresinde ağaç budama, villa bakımı ve dış cephe işleri
+                için sepetli vinç kiralama hizmeti sunuyoruz. İşinize uygun erişim çözümünü saha
+                koşullarına göre birlikte değerlendirebiliriz.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center gap-4 mb-8">
@@ -180,7 +162,6 @@ export default function GolbasiPage() {
                   <MessageCircle size={20} />
                   WhatsApp
                 </a>
-
               </div>
             </div>
           </div>
@@ -207,10 +188,15 @@ export default function GolbasiPage() {
                   />
                 </div>
                 <div className="p-6">
-                  <p className="text-sm font-medium text-emerald-700 mb-2">Tulumtaş / Gölbaşı / Ankara</p>
-                  <h3 className="text-xl font-bold text-gray-900 mb-3">Tulumtaş Villa Sitesi – Ağaç Budama</h3>
+                  <p className="text-sm font-medium text-emerald-700 mb-2">
+                    Tulumtaş / Gölbaşı / Ankara
+                  </p>
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">
+                    Tulumtaş Villa Sitesi – Ağaç Budama
+                  </h3>
                   <p className="text-gray-600 leading-relaxed mb-4">
-                    70 konutluk villa sitesinde bir gün süren ağaç budama çalışmasında, yüksek ve erişimi zor dallara sepetli vinçle ulaşım sağlandı.
+                    70 konutluk villa sitesinde bir gün süren ağaç budama çalışmasında, yüksek ve
+                    erişimi zor dallara sepetli vinçle ulaşım sağlandı.
                   </p>
                   <span className="text-emerald-700 font-semibold">Gerçek çalışmayı incele →</span>
                 </div>
@@ -227,13 +213,17 @@ export default function GolbasiPage() {
                 Gölbaşı Sepetli Vinç Hizmetleri
               </h2>
               <p className="text-lg text-gray-600">
-                Ağaç budama ve peyzaj bakımı sırasında yüksek noktalara erişim, dış cephe ve montaj işleri için kiralama seçeneklerimiz. İşin kapsamına göre saatlik veya günlük planlama yapılır.
+                Ağaç budama ve peyzaj bakımı sırasında yüksek noktalara erişim, dış cephe ve montaj
+                işleri için kiralama seçeneklerimiz. İşin kapsamına göre saatlik veya günlük
+                planlama yapılır.
               </p>
             </div>
             <p className="text-center text-gray-600 mb-8">
               Kiralama bedelini etkileyen unsurlar için{' '}
-              <Link href="/sepetli-vinc-kiralama-fiyatlari" className="text-emerald-700 underline">sepetli vinç kiralama fiyatları</Link>
-              {' '}sayfamızı inceleyebilirsiniz.
+              <Link href="/sepetli-vinc-kiralama-fiyatlari" className="text-emerald-700 underline">
+                sepetli vinç kiralama fiyatları
+              </Link>{' '}
+              sayfamızı inceleyebilirsiniz.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
               <Link

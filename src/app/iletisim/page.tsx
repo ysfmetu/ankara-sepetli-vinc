@@ -9,7 +9,6 @@ import LeadForm from '@/components/LeadForm';
 import Breadcrumb from '@/components/Breadcrumb';
 
 import { getMetadataAlternates, getCanonicalUrl } from '@/lib/seo-utils';
-import { SEO_CONFIG } from '@/config/seo';
 
 export const metadata: Metadata = {
   title: 'İletişim | Ankara Sepetli Vinç Kiralama 7/24 Destek',
@@ -28,38 +27,8 @@ export default function IletisimPage() {
   const phone = '0551 606 68 78';
   const telLink = 'tel:+905516066878';
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
-    '@id': `${SEO_CONFIG.baseUrl}/#business`,
-    name: 'ASV Ankara Sepetli Vinç Kiralama',
-    telephone: '+905516066878',
-    email: 'ysf.metu@gmail.com',
-    url: SEO_CONFIG.baseUrl,
-    image: `${SEO_CONFIG.baseUrl}/logo.png`,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: 'Ostim Organize Sanayi Bölgesi',
-      addressLocality: 'Yenimahalle',
-      addressRegion: 'Ankara',
-      addressCountry: 'TR',
-    },
-    areaServed: 'Ankara',
-    contactPoint: {
-      '@type': 'ContactPoint',
-      telephone: '+905516066878',
-      contactType: 'customer service',
-      areaServed: 'TR',
-      availableLanguage: 'Turkish',
-    },
-  };
-
   return (
     <div className="flex flex-col min-h-screen bg-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
       <Header />
 
       <main className="flex-grow">
@@ -76,10 +45,8 @@ export default function IletisimPage() {
             </h1>
             <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
               <strong>Ankara vinç kiralama</strong> ve <strong>sepetli vinç kiralama Ankara</strong>{' '}
-              çözümleri için bize 7 gün 24 saat ulaşabilirsiniz. Acil durumlarda{' '}
-              <strong>operatörlü vinç kiralama</strong> taleplerinize anında yanıt veriyor, Ostim
-              merkezimizden aracı derhal yola çıkarıyoruz. Size en yakın vinci yönlendirebilmemiz
-              için çalışma lokasyonunuzu iletmeniz yeterlidir.
+              çözümleri için bize 7 gün 24 saat ulaşabilirsiniz. Çalışma konumunuzu ve işin
+              detaylarını paylaşın; ihtiyacınıza uygun araç ve operatör için teklif hazırlayalım.
             </p>
           </div>
         </div>
@@ -112,11 +79,10 @@ export default function IletisimPage() {
                   <MapPin size={28} />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-gray-900">Merkez Garaj Tesisimiz</h3>
+                  <h3 className="text-lg font-bold text-gray-900">Hizmet Bölgemiz</h3>
                   <p className="text-lg text-gray-600 font-medium mt-1">
-                    Ostim Organize Sanayi Bölgesi
-                    <br />
-                    Yenimahalle / Ankara, TR
+                    Ostim, Yenimahalle, Çankaya, Etimesgut, Sincan, Keçiören ve Mamak başta olmak
+                    üzere Ankara genelinde sahada hizmet veriyoruz.
                   </p>
                 </div>
               </div>
@@ -209,8 +175,8 @@ export default function IletisimPage() {
         </div>
 
         <CallToAction
-          title="Çayımızı İçmeye Bekleriz"
-          message="Merhaba, adresinizi rica edebilir miyim? Görüşmeye gelmek istiyorum."
+          title="İşiniz İçin Teklif Alın"
+          message="Çalışma konumunuzu ve iş detaylarını paylaşın; ihtiyacınıza uygun araç ve operatör için en kısa sürede teklif hazırlayalım."
         />
       </main>
 

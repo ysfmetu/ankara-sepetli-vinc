@@ -124,14 +124,14 @@ const districtsData = [
     slug: 'haymana',
     image: '/images/blog/haymana-ak3-27-metre-sepetli-vinc-cati-temizligi.webp',
     excerpt:
-      'Kurumsal tesisler, çatı kontrolü, temizlik ve yüksek erişim gerektiren çalışmalar için Haymana\'da operatörlü sepetli vinç desteği.',
+      "Kurumsal tesisler, çatı kontrolü, temizlik ve yüksek erişim gerektiren çalışmalar için Haymana'da operatörlü sepetli vinç desteği.",
   },
   {
     name: 'Bala',
     slug: 'bala',
     image: '/images/blog/bala-kurumsal-tesiste-4-gunluk-sepetli-vinc-hizmeti-kapak.webp',
     excerpt:
-      'Bala\'da kurumsal tesis çalışmaları, çatı ve dış cephe bakımı ile uzun süreli planlı vinç operasyonları için operatörlü sepetli vinç kiralama.',
+      "Bala'da kurumsal tesis çalışmaları, çatı ve dış cephe bakımı ile uzun süreli planlı vinç operasyonları için operatörlü sepetli vinç kiralama.",
   },
   {
     name: 'Kahramankazan',
@@ -173,24 +173,6 @@ export default function BolgelerPage() {
         },
         serviceType: 'Sepetli Vinç Kiralama',
         url: getCanonicalUrl('/bolgeler'),
-      },
-      {
-        '@type': 'LocalBusiness',
-        '@id': `${SEO_CONFIG.baseUrl}/#business`,
-        name: 'ASV Ankara Sepetli Vinç Kiralama',
-        url: SEO_CONFIG.baseUrl,
-        telephone: '+905516066878',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: 'Ostim Organize Sanayi Bölgesi',
-          addressLocality: 'Yenimahalle',
-          addressRegion: 'Ankara',
-          addressCountry: 'TR',
-        },
-        areaServed: {
-          '@type': 'City',
-          name: 'Ankara',
-        },
       },
       {
         '@type': 'FAQPage',

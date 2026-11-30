@@ -92,24 +92,6 @@ export default function AgacBudamaPage() {
         url: getCanonicalUrl('/hizmetler/agac-budama'),
       },
       {
-        '@type': 'LocalBusiness',
-        '@id': `${SEO_CONFIG.baseUrl}/#business`,
-        name: 'ASV Ankara Sepetli Vinç Kiralama',
-        url: SEO_CONFIG.baseUrl,
-        telephone: '+905516066878',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: 'Ostim Organize Sanayi Bölgesi',
-          addressLocality: 'Yenimahalle',
-          addressRegion: 'Ankara',
-          addressCountry: 'TR',
-        },
-        areaServed: {
-          '@type': 'City',
-          name: 'Ankara',
-        },
-      },
-      {
         '@type': 'FAQPage',
         mainEntity: faqs.map((faq) => ({
           '@type': 'Question',
@@ -184,19 +166,27 @@ export default function AgacBudamaPage() {
               <p className="text-base md:text-lg text-gray-200 leading-relaxed mb-6 max-w-3xl">
                 Ankara ağaç budama ihtiyaçlarında, yüksek ve erişilmesi zor dallara ulaşmak için
                 operatörlü sepetli vinç desteği sunuyoruz. Villa ve site bahçelerinde çalışma
-                yapılacak ağacın konumunu, araç girişini ve zemin koşullarını değerlendirerek
-                uygun erişim çözümünü planlıyoruz. Her işin kapsamı farklıdır; budama yapılacak
-                bölümler ve ihtiyaç duyulan ekipman çalışma öncesinde netleştirilir. Ağacın ve
-                çevresinin fotoğraflarını, konumunu ve talebinizi telefon veya WhatsApp üzerinden
-                paylaşarak ön bilgi alabilirsiniz. Aşağıda tamamladığımız gerçek saha
-                çalışmalarını inceleyebilir, benzer bir iş için hizmet kapsamını ve kiralama
-                seçeneklerini bizimle görüşebilirsiniz.
+                yapılacak ağacın konumunu, araç girişini ve zemin koşullarını değerlendirerek uygun
+                erişim çözümünü planlıyoruz. Her işin kapsamı farklıdır; budama yapılacak bölümler
+                ve ihtiyaç duyulan ekipman çalışma öncesinde netleştirilir. Ağacın ve çevresinin
+                fotoğraflarını, konumunu ve talebinizi telefon veya WhatsApp üzerinden paylaşarak ön
+                bilgi alabilirsiniz. Aşağıda tamamladığımız gerçek saha çalışmalarını inceleyebilir,
+                benzer bir iş için hizmet kapsamını ve kiralama seçeneklerini bizimle
+                görüşebilirsiniz.
               </p>
               <div className="flex flex-col sm:flex-row gap-3">
-                <a href="tel:05516066878" className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-hover px-6 py-3.5 rounded-xl font-bold transition-colors">
+                <a
+                  href="tel:05516066878"
+                  className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-hover px-6 py-3.5 rounded-xl font-bold transition-colors"
+                >
                   <Phone size={20} /> Hemen Ara: 0551 606 68 78
                 </a>
-                <a href="https://wa.me/905516066878" target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebd5a] px-6 py-3.5 rounded-xl font-bold transition-colors">
+                <a
+                  href="https://wa.me/905516066878"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebd5a] px-6 py-3.5 rounded-xl font-bold transition-colors"
+                >
                   <MessageCircle size={20} /> WhatsApp
                 </a>
               </div>
@@ -222,13 +212,25 @@ export default function AgacBudamaPage() {
                   } ${projects.length % 3 === 1 && index === projects.length - 1 ? 'lg:col-start-2' : ''}`}
                 >
                   <div className="relative h-52 w-full bg-gray-100 overflow-hidden">
-                    <Image src={project.image} alt={project.alt} fill sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" className="object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <Image
+                      src={project.image}
+                      alt={project.alt}
+                      fill
+                      sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
                   </div>
                   <div className="p-5 flex flex-col flex-1">
                     <p className="text-xs font-semibold text-green-700 mb-2">{project.location}</p>
-                    <h3 className="text-lg font-bold text-gray-900 leading-snug mb-3">{project.title}</h3>
-                    <p className="text-sm text-gray-600 leading-relaxed line-clamp-3 mb-4">{project.description}</p>
-                    <span className="mt-auto inline-flex items-center gap-1 text-green-700 text-sm font-semibold">Projeyi İncele <ChevronRight size={16} /></span>
+                    <h3 className="text-lg font-bold text-gray-900 leading-snug mb-3">
+                      {project.title}
+                    </h3>
+                    <p className="text-sm text-gray-600 leading-relaxed line-clamp-3 mb-4">
+                      {project.description}
+                    </p>
+                    <span className="mt-auto inline-flex items-center gap-1 text-green-700 text-sm font-semibold">
+                      Projeyi İncele <ChevronRight size={16} />
+                    </span>
                   </div>
                 </Link>
               ))}
@@ -238,46 +240,100 @@ export default function AgacBudamaPage() {
 
         <section className="py-10 md:py-14 bg-white border-b border-gray-100">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Sepetli Vinç ile Ağaç Budama</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
+              Sepetli Vinç ile Ağaç Budama
+            </h2>
             <div className="space-y-4 text-gray-600 leading-relaxed">
               <p>
                 Sepetli vinç ile ağaç budama, yüksek dallara çalışma platformundan erişim
                 sağlanabilen işlerde tercih edilebilir. Villa ve site bahçelerinde dalların
-                yapılara, bahçe sınırlarına ve geçiş yollarına göre konumu incelenir. Amaç,
-                budama yapılacak bölüme uygun mesafeden ulaşabilmektir; her ağaç için aynı
-                yöntem veya araç uygun olmayabilir.
+                yapılara, bahçe sınırlarına ve geçiş yollarına göre konumu incelenir. Amaç, budama
+                yapılacak bölüme uygun mesafeden ulaşabilmektir; her ağaç için aynı yöntem veya araç
+                uygun olmayabilir.
               </p>
               <p>
-                Ekipman seçerken çalışma yüksekliği kadar yatay erişim mesafesi de önemlidir.
-                Aracın bahçeye girebilmesi, kurulum için yeterli alan bulunması ve zeminin
-                taşıma koşulları birlikte değerlendirilir. Eğim, çevredeki yapılar, elektrik
-                hatları ve hava koşulları çalışma planını etkileyebilir. Yaya ve araç
-                geçişlerinin düzenlenmesi ile budanacak dalların çevreden ayrılması da saha
-                hazırlığının parçasıdır.
+                Ekipman seçerken çalışma yüksekliği kadar yatay erişim mesafesi de önemlidir. Aracın
+                bahçeye girebilmesi, kurulum için yeterli alan bulunması ve zeminin taşıma koşulları
+                birlikte değerlendirilir. Eğim, çevredeki yapılar, elektrik hatları ve hava
+                koşulları çalışma planını etkileyebilir. Yaya ve araç geçişlerinin düzenlenmesi ile
+                budanacak dalların çevreden ayrılması da saha hazırlığının parçasıdır.
               </p>
               <p>
                 İşin kapsamını görüşmek için ağacın tamamını, erişilecek dalları ve araç girişini
                 gösteren fotoğraflar paylaşabilirsiniz. Budama, dal toplama, temizlik ve nakliye
-                beklentilerinin önceden belirtilmesi, teklifin hangi işleri kapsadığını
-                netleştirir. <Link href="/hizmetler/operatorlu-vinc-kiralama" className="text-primary underline">Operatörlü vinç</Link>
-                {' '}desteği, saha ihtiyacına göre <Link href="/hizmetler/saatlik-vinc-kiralama" className="text-primary underline">saatlik</Link>
-                {' '}veya <Link href="/hizmetler/gunluk-vinc-kiralama" className="text-primary underline">günlük kiralama</Link>
-                {' '}ile planlanabilir. Uygun araç ve süre hakkında bilgi için <Link href="/hizmetler/sepetli-vinc-kiralama" className="text-primary underline">sepetli vinç kiralama</Link>
-                {' '}seçeneklerini inceleyebilirsiniz. Budama sürecine ilişkin ek bilgiler
-                {' '}<Link href="/blog/agac-budama-sepetli-vinc" className="text-primary underline">ağaç budama rehberimizde</Link> yer alır.
+                beklentilerinin önceden belirtilmesi, teklifin hangi işleri kapsadığını netleştirir.{' '}
+                <Link href="/hizmetler/operatorlu-vinc-kiralama" className="text-primary underline">
+                  Operatörlü vinç
+                </Link>{' '}
+                desteği, saha ihtiyacına göre{' '}
+                <Link href="/hizmetler/saatlik-vinc-kiralama" className="text-primary underline">
+                  saatlik
+                </Link>{' '}
+                veya{' '}
+                <Link href="/hizmetler/gunluk-vinc-kiralama" className="text-primary underline">
+                  günlük kiralama
+                </Link>{' '}
+                ile planlanabilir. Uygun araç ve süre hakkında bilgi için{' '}
+                <Link href="/hizmetler/sepetli-vinc-kiralama" className="text-primary underline">
+                  sepetli vinç kiralama
+                </Link>{' '}
+                seçeneklerini inceleyebilirsiniz. Budama sürecine ilişkin ek bilgiler{' '}
+                <Link href="/blog/agac-budama-sepetli-vinc" className="text-primary underline">
+                  ağaç budama rehberimizde
+                </Link>{' '}
+                yer alır.
               </p>
             </div>
             <details className="mt-6 rounded-xl border border-gray-200 text-sm text-gray-600">
-              <summary className="cursor-pointer px-4 py-3 font-semibold text-gray-900">Hizmet seçenekleri ve bölge bağlantıları</summary>
-              <nav aria-label="İlgili hizmet ve bölgeler" className="flex flex-wrap gap-x-4 gap-y-3 px-4 pb-4">
-                <Link href="/hizmetler" className="underline hover:text-primary">Tüm hizmetler</Link>
-                <Link href="/bolgeler" className="underline hover:text-primary">Hizmet bölgeleri</Link>
-                <Link href="/bolgeler/cankaya-sepetli-vinc-kiralama" className="underline hover:text-primary">Çankaya</Link>
-                <Link href="/bolgeler/etimesgut-sepetli-vinc-kiralama" className="underline hover:text-primary">Etimesgut</Link>
-                <Link href="/bolgeler/kecioren-sepetli-vinc-kiralama" className="underline hover:text-primary">Keçiören</Link>
-                <Link href="/bolgeler/ostim-sepetli-vinc-kiralama" className="underline hover:text-primary">Ostim</Link>
-                <Link href="/bolgeler/yenimahalle-sepetli-vinc-kiralama" className="underline hover:text-primary">Yenimahalle</Link>
-                <Link href="/bolgeler/sincan-sepetli-vinc-kiralama" className="underline hover:text-primary">Sincan</Link>
+              <summary className="cursor-pointer px-4 py-3 font-semibold text-gray-900">
+                Hizmet seçenekleri ve bölge bağlantıları
+              </summary>
+              <nav
+                aria-label="İlgili hizmet ve bölgeler"
+                className="flex flex-wrap gap-x-4 gap-y-3 px-4 pb-4"
+              >
+                <Link href="/hizmetler" className="underline hover:text-primary">
+                  Tüm hizmetler
+                </Link>
+                <Link href="/bolgeler" className="underline hover:text-primary">
+                  Hizmet bölgeleri
+                </Link>
+                <Link
+                  href="/bolgeler/cankaya-sepetli-vinc-kiralama"
+                  className="underline hover:text-primary"
+                >
+                  Çankaya
+                </Link>
+                <Link
+                  href="/bolgeler/etimesgut-sepetli-vinc-kiralama"
+                  className="underline hover:text-primary"
+                >
+                  Etimesgut
+                </Link>
+                <Link
+                  href="/bolgeler/kecioren-sepetli-vinc-kiralama"
+                  className="underline hover:text-primary"
+                >
+                  Keçiören
+                </Link>
+                <Link
+                  href="/bolgeler/ostim-sepetli-vinc-kiralama"
+                  className="underline hover:text-primary"
+                >
+                  Ostim
+                </Link>
+                <Link
+                  href="/bolgeler/yenimahalle-sepetli-vinc-kiralama"
+                  className="underline hover:text-primary"
+                >
+                  Yenimahalle
+                </Link>
+                <Link
+                  href="/bolgeler/sincan-sepetli-vinc-kiralama"
+                  className="underline hover:text-primary"
+                >
+                  Sincan
+                </Link>
               </nav>
             </details>
           </div>
@@ -285,13 +341,22 @@ export default function AgacBudamaPage() {
 
         <section className="py-10 md:py-14 bg-gray-50">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 text-center mb-8">Sık Sorulan Sorular</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 text-center mb-8">
+              Sık Sorulan Sorular
+            </h2>
             <div className="space-y-3">
               {faqs.map((faq, index) => (
-                <details key={faq.q} id={index === faqs.length - 1 ? 'fiyatlar' : undefined} className="group bg-white border border-gray-200 rounded-xl [&_summary::-webkit-details-marker]:hidden">
+                <details
+                  key={faq.q}
+                  id={index === faqs.length - 1 ? 'fiyatlar' : undefined}
+                  className="group bg-white border border-gray-200 rounded-xl [&_summary::-webkit-details-marker]:hidden"
+                >
                   <summary className="flex items-center justify-between gap-4 cursor-pointer p-5 font-semibold text-gray-900 hover:text-primary">
                     {faq.q}
-                    <ChevronDown size={20} className="shrink-0 transition-transform group-open:rotate-180" />
+                    <ChevronDown
+                      size={20}
+                      className="shrink-0 transition-transform group-open:rotate-180"
+                    />
                   </summary>
                   <p className="px-5 pb-5 text-gray-600 leading-relaxed">{faq.a}</p>
                 </details>
@@ -322,7 +387,6 @@ export default function AgacBudamaPage() {
           <span className="text-xs font-extrabold uppercase tracking-wide">WhatsApp</span>
         </a>
       </div>
-
     </div>
   );
 }

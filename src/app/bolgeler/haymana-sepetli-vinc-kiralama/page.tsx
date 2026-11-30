@@ -34,7 +34,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "Haymana'ya sepetli vinç gönderiyorsunuz?",
-    a: "Evet. Haymana ilçesi ve çevresine operatörlü sepetli vinç hizmeti sunuyoruz. Çalışmanın yeri ve niteliğine göre en uygun aracı planlamak için konum ve iş detaylarınızı paylaşmanız yeterlidir.",
+    a: 'Evet. Haymana ilçesi ve çevresine operatörlü sepetli vinç hizmeti sunuyoruz. Çalışmanın yeri ve niteliğine göre en uygun aracı planlamak için konum ve iş detaylarınızı paylaşmanız yeterlidir.',
   },
   {
     q: 'Kurumsal tesislerde vinç hizmeti sağlıyor musunuz?',
@@ -79,24 +79,6 @@ export default function HaymanaPage() {
         description:
           "Haymana'da kurumsal tesis, çatı kontrolü, temizlik, kuşkonmaz montajı ve platform taşıma çalışmaları için operatörlü sepetli vinç hizmeti.",
         url: getCanonicalUrl('/bolgeler/haymana-sepetli-vinc-kiralama'),
-      },
-      {
-        '@type': 'LocalBusiness',
-        '@id': `${SEO_CONFIG.baseUrl}/#business`,
-        name: 'ASV Ankara Sepetli Vinç Kiralama',
-        url: SEO_CONFIG.baseUrl,
-        telephone: '+905516066878',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: 'Ostim Organize Sanayi Bölgesi',
-          addressLocality: 'Yenimahalle',
-          addressRegion: 'Ankara',
-          addressCountry: 'TR',
-        },
-        areaServed: {
-          '@type': 'City',
-          name: 'Ankara',
-        },
       },
       {
         '@type': 'FAQPage',
@@ -383,7 +365,10 @@ export default function HaymanaPage() {
                 işletmelere ev sahipliği yapan bir ilçedir. Bu işletmelerde periyodik bakım,
                 temizlik, ekipman montajı veya büyük parçaların taşınması gibi ihtiyaçlar zaman
                 zaman ortaya çıkar. Bu tür çalışmalar için iskele kurmanın pratik olmadığı yerlerde{' '}
-                <Link href="/hizmetler/operatorlu-vinc-kiralama" className="text-primary underline font-medium">
+                <Link
+                  href="/hizmetler/operatorlu-vinc-kiralama"
+                  className="text-primary underline font-medium"
+                >
                   operatörlü vinç kiralama
                 </Link>{' '}
                 çözümümüz devreye girer.
@@ -395,7 +380,10 @@ export default function HaymanaPage() {
               <p>
                 Büyük tesis çatıları düzenli temizlik ve kontrol gerektirir. 27 metre erişim
                 kapasitesine sahip{' '}
-                <Link href="/hizmetler/sepetli-vinc-kiralama" className="text-primary underline font-medium">
+                <Link
+                  href="/hizmetler/sepetli-vinc-kiralama"
+                  className="text-primary underline font-medium"
+                >
                   sepetli vinç
                 </Link>
                 , tesis çevresini dolaşarak çatının farklı noktalarına güvenle ulaşır. Temizlik
@@ -414,15 +402,13 @@ export default function HaymanaPage() {
                 karmaşasını önler.
               </p>
 
-              <h3 className="text-2xl font-bold mt-8 mb-4">
-                Platform ve Ekipman Taşıma
-              </h3>
+              <h3 className="text-2xl font-bold mt-8 mb-4">Platform ve Ekipman Taşıma</h3>
               <p>
                 Tesis içindeki büyük yapısal platformların veya ağır ekipmanların tesis dışına
                 taşınması, yüksek kapasiteli çift kırma vinç gerektiren bir işlemdir. Bu tür
                 operasyonlarda aynı zamanda sepetli vinç de yük taşıma sürecine destek amacıyla
-                eşlik edebilir. Haymana'daki AK3 tesisinde bu tür bir çalışmayı 36 tonluk çift
-                kırma vinç ve 27 metre sepetli vinç koordinasyonuyla gerçekleştirdik. Detaylar için{' '}
+                eşlik edebilir. Haymana'daki AK3 tesisinde bu tür bir çalışmayı 36 tonluk çift kırma
+                vinç ve 27 metre sepetli vinç koordinasyonuyla gerçekleştirdik. Detaylar için{' '}
                 <Link
                   href="/blog/haymana-aviagen-ak3-ank2-tesisleri-vinc-calismasi"
                   className="text-primary underline font-medium"
@@ -432,17 +418,21 @@ export default function HaymanaPage() {
                 inceleyebilirsiniz.
               </p>
 
-              <h3 className="text-2xl font-bold mt-8 mb-4">
-                Hizmet Seçenekleri
-              </h3>
+              <h3 className="text-2xl font-bold mt-8 mb-4">Hizmet Seçenekleri</h3>
               <p>
                 Haymana'daki çalışmalar için saatlik, günlük veya işe dayalı hizmet seçenekleri
                 sunulmaktadır. Kısa süreli çatı müdahaleleri için{' '}
-                <Link href="/hizmetler/saatlik-vinc-kiralama" className="text-primary underline font-medium">
+                <Link
+                  href="/hizmetler/saatlik-vinc-kiralama"
+                  className="text-primary underline font-medium"
+                >
                   saatlik kiralama
                 </Link>
                 , daha uzun süren tesis çalışmaları için ise{' '}
-                <Link href="/hizmetler/gunluk-vinc-kiralama" className="text-primary underline font-medium">
+                <Link
+                  href="/hizmetler/gunluk-vinc-kiralama"
+                  className="text-primary underline font-medium"
+                >
                   günlük kiralama modeli
                 </Link>{' '}
                 değerlendirilebilir. Bala tesisindeki gibi çok günlü kurumsal operasyonlarda her

@@ -129,7 +129,6 @@ export default function SepetliVincKiralamaFiyatlariPage() {
         description:
             'Ankara genelinde saatlik, günlük ve uzun süreli operatörlü sepetli vinç kiralama hizmeti. 10 metreden 75 metreye kadar farklı kapasitelerde araç filosu.',
         provider: {
-            '@type': 'LocalBusiness',
             '@id': 'https://ankarasepetlivinckirala.com/#business',
         },
         areaServed: {

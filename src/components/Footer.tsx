@@ -14,7 +14,11 @@ export default function Footer() {
           {/* Brand & About */}
           <div className="space-y-4">
             <div className="mb-6 flex">
-              <Link href="/" aria-label="ASV Ankara Sepetli Vinç Ana Sayfa" className="inline-block relative w-max">
+              <Link
+                href="/"
+                aria-label="ASV Ankara Sepetli Vinç Ana Sayfa"
+                className="inline-block relative w-max"
+              >
                 <Logo variant="light" hideText={false} iconSize={44} />
               </Link>
             </div>
@@ -33,7 +37,7 @@ export default function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
                 <MapPin className="text-primary shrink-0 mt-1" size={18} />
-                <span className="text-sm">Ostim Organize Sanayi Bölgesi Yenimahalle / Ankara</span>
+                <span className="text-sm">Hizmet bölgemiz: Ankara</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="text-primary shrink-0" size={18} />
