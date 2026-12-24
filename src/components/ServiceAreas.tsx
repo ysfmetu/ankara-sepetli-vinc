@@ -5,7 +5,7 @@ import { MapPin } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 
-export default function ServiceAreas() {
+export default function ServiceAreas({ includeEryaman = false }: { includeEryaman?: boolean }) {
   const [activeDistrict, setActiveDistrict] = useState<string | null>(null);
 
   const districts = [
@@ -15,6 +15,7 @@ export default function ServiceAreas() {
     { name: 'Keçiören', slug: 'kecioren' },
     { name: 'Mamak', slug: 'mamak' },
     { name: 'Etimesgut', slug: 'etimesgut' },
+    ...(includeEryaman ? [{ name: 'Eryaman', slug: 'eryaman' }] : []),
     { name: 'Altındağ', slug: 'altindag' },
     { name: 'Pursaklar', slug: 'pursaklar' },
     { name: 'Gölbaşı', slug: 'golbasi' },

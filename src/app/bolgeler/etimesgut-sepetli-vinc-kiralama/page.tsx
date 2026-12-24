@@ -224,7 +224,37 @@ export default function EtimesgutPage() {
               çalışmalarından bazılarını inceleyin.
             </p>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-left mb-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-left mb-12">
+              {/* Eryaman Dış Cephe Tamiratı Projesi */}
+              <div className="bg-white rounded-2xl shadow-sm border border-teal-100 hover:shadow-md transition-shadow flex flex-col overflow-hidden">
+                <div className="relative h-56 w-full">
+                  <Image
+                    src="/images/blog/ankara-eryaman-36-metre-sepetli-vinc-kiralama.webp"
+                    alt="Eryaman 36 metre sepetli vinç ile dış cephe tamiratı"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <div className="p-6 flex flex-col flex-grow">
+                  <span className="inline-block px-3 py-1 bg-teal-100 text-teal-800 text-xs font-bold rounded-full mb-4 self-start">
+                    Eryaman
+                  </span>
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">
+                    Eryaman – 36 Metre Sepetli Vinç ile Dış Cephe Tamiratı
+                  </h3>
+                  <p className="text-gray-700 mb-6 flex-grow text-sm leading-relaxed">
+                    Eryaman&apos;da bulunan bir konut sitesinin dış cephe tamir ve tadilat işlemleri
+                    için 36 metrelik sepetli vinç ile tam günlük çalışma gerçekleştirildi.
+                  </p>
+                  <Link
+                    href="/blog/eryaman-36-metre-sepetli-vinc-dis-cephe-tamirati"
+                    className="inline-flex items-center text-teal-700 font-bold hover:text-teal-600 transition-colors"
+                  >
+                    Eryaman projesini inceleyin <ArrowRight size={16} className="ml-1" />
+                  </Link>
+                </div>
+              </div>
+
               {/* Elvankent Halı Saha Projesi */}
               <div className="bg-white rounded-2xl shadow-sm border border-teal-100 hover:shadow-md transition-shadow flex flex-col overflow-hidden">
                 <div className="relative h-56 w-full">

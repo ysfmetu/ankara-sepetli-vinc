@@ -305,7 +305,7 @@ export default function BolgelerPage() {
           </div>
         </div>
 
-        <ServiceAreas />
+        <ServiceAreas includeEryaman />
 
         {/* Bölge Kartları Alanı */}
         <div className="bg-gray-50 py-16 border-y border-gray-100">

@@ -416,7 +416,14 @@ export default function SepetliVincKiralamaPage() {
                 <p className="text-gray-600 mb-6 text-sm leading-relaxed">
                   Apartmanların ve sitelerin çatı akıntılarının tamiri, yağmur oluğu onarımı, dış
                   cephe boya rötuşları, mantolama düzeltmeleri ve korniş montajları gibi işlemlerde
-                  saatler süren iskele işlemlerine gerek kalmadan anında çözüm sunar.
+                  saatler süren iskele işlemlerine gerek kalmadan anında çözüm sunar. Örneğin{' '}
+                  <Link
+                    href="/blog/eryaman-36-metre-sepetli-vinc-dis-cephe-tamirati"
+                    className="font-semibold underline text-primary hover:text-primary/80 transition-colors"
+                  >
+                    Eryaman&apos;da 36 metre sepetli vinç ile gerçekleştirdiğimiz dış cephe tamiratı
+                  </Link>{' '}
+                  bu kapsamdaki gerçek saha çalışmalarımızdan biridir.
                 </p>
                 <a
                   href={`https://wa.me/${siteConfig.contact.whatsappNumber}`}
